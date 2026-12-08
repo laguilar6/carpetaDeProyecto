@@ -6,7 +6,7 @@ import * as THREE from 'three';
 
 // 1. Componente que carga y muestra tu modelo
 function Escenario() {
-  const { scene } = useGLTF('/escenarioLF.glb');
+  const { scene } = useGLTF(`${import.meta.env.BASE_URL}bar_ext_nav.glb`);
   useEffect(() => {
     scene.scale.set(1, 1, 1);
     scene.position.set(0, 0, 0);
